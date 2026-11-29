@@ -1,0 +1,52 @@
+12. keys-->it returns only keys
+// let array=[10,20,30,40,50]
+// console.log(array.keys());//Object [Array Iterator] {} so we use
+// for (let x of array.keys()){
+//     console.log(x);
+// }
+
+
+//!13.values-->it returns only values
+// let array=[10,20,30,40,50]
+// console.log(array.values());//Object [Array Iterator] {} so we use
+// for (let x of array.values()){
+//     console.log(x);}
+
+// !14.every-->it checks whether all the elements in the array pass the test implemented by the provided function. 
+// !It returns a Boolean value.
+
+// let arr1=[2,4,6]
+// let data=['red','blue','green']
+// console.log(arr1.every((num)=>num%2 === 0));
+// console.log(data.every((data)=>data === 'green'));
+
+// ~16.some-->atleast one should pass the implemented test
+// let array=[1,2,3,4,5,6]
+// console.log(array.some((num)=>num>5));
+// console.log(array);
+
+// ~17.fill-->it works like replace with starting index and ending index.without indexes it replaces all the values with a given value
+// let array=[1,2,3,4,5,6]
+// console.log(array.fill("somu"));//without index  [ 'somu', 'somu', 'somu', 'somu', 'somu', 'somu' ]
+// console.log(array.fill("somu",3));//with starting index [ 1, 2, 3, 'somu', 'somu', 'somu' ]
+// console.log(array.fill("somu",3,5));//with SI and EI [ 1, 2, 3, 'somu', 'somu', 6 ]
+// console.log(array);
+
+// ~18.find()-->it will return the first element which satisfies the condition
+// let array=[1,2,3,4,5]
+// console.log(array.find((num)=>num%2!==0));//1
+// console.log(array.find((num)=>num%2===0));//2
+
+
+// ~19.findLast()-->it will return the last element which satisfies the condition
+// let array=[1,2,3,4,5]
+// console.log(array.findLast((num)=>num%2===0));//4
+
+
+// ~20.findIndex()-->it will return the index of first element which satisfies the condition
+// let array=[1,2,3,4,5]
+// console.log(array.findIndex((num)=>num%2===0))//1
+
+// ~21.findLastIndex()-->it will return the index of last element which satisfies the condition
+// let array=[1,2,3,4,5]
+// console.log(array.findLastIndex((num)=>num%2!==0));//3
