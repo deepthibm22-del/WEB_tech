@@ -21,7 +21,7 @@
 // console.log(Math.trunc(10.4));                             //?10
 // console.log(Math.trunc(10.0000000000));                    //?10
 
-// &min and max
+// &min and max-->it will not work with array
 // !Math.Min
 // console.log(Math.min(1,2,3,4,5));                          //?1
 // console.log(Math.min([1,2,3,4,5]));                        //?NaN
