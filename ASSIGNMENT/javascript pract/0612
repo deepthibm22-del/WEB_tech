@@ -1,0 +1,97 @@
+// function orderfood() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is ordered");
+//             resolve()
+
+//         }, 2000);
+
+//     })
+// }
+
+// function preparefood() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is prepared");
+//             resolve()
+
+//         }, 5000);
+//     })
+// }
+// function payment() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Payment is done👍");
+//             resolve()
+
+//         }, 3000);
+//     })
+// }
+// function takeAway() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is ready to takeAway");
+//             resolve()
+
+//         }, 4000);
+//     })
+// }
+//  async function HandlingFood() {
+//     await orderfood()
+//     await preparefood()
+//     await payment()
+//     await takeAway()
+//     console.log("Enjoy your meal🍕🤗");
+//  }
+//  HandlingFood()
+
+
+
+//  !traditional way of handling callback hell by using promise
+// function orderfood() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is ordered");
+//             resolve()
+
+//         }, 2000);
+
+//     })
+// }
+
+// function preparefood() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is prepared");
+//             resolve()
+
+//         }, 5000);
+//     })
+// }
+// function payment() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Payment is done👍");
+//             resolve()
+
+//         }, 3000);
+//     })
+// }
+// function takeAway() {
+//     return new Promise((resolve) => {
+//         setTimeout(() => {
+//             console.log("Food is ready to takeAway");
+//             resolve()
+
+//         }, 4000);
+//     })
+// }
+// orderfood().then(() => {
+//     return preparefood()
+// }).then(() => {
+//     return payment()
+// }).then(() => {
+//     return takeAway()
+// }).then(() => {
+//     console.log("Enjoy your meal🍕🤗");
+// })
