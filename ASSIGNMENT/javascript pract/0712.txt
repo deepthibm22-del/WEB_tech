@@ -1,0 +1,32 @@
+1.const students = [
+    { name: "Amit", marks: 85 },
+    { name: "Rahul", marks: 35 },
+    { name: "Sneha", marks: 92 },
+    { name: "Priya", marks: 28 },
+    { name: "Kiran", marks: 65 }
+];
+
+
+*.let passed = students.filter(student => student.marks >= 35);
+
+console.log(passed);
+
+
+*.let highest = students.reduce((top, student) => {
+    return student.marks > top.marks ? student : top;
+});
+
+console.log(highest);
+
+
+*.let totalMarks = students.reduce((sum, student) => {
+    return sum + student.marks;
+}, 0);
+
+let average = totalMarks / students.length;
+
+console.log("Average marks:", average);
+
+let studentNames = students.map(student => student.name);
+
+console.log(studentNames);
