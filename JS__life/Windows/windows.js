@@ -10,25 +10,22 @@
 
 
 
-// this (gloabalthis) always points to the global obj
+// this (gloabalThis) always points to the global obj
 // console.log(globalThis);
 
 
 // !execute in browser
-// console.log(window.innerHeight);
+console.log(window.innerHeight);
 // console.log(window.innerWidth);
 
 // console.log(window.screen);    //~Screen {availWidth: 320, availHeight: 689, width: 320, height: 689, colorDepth: 24, …}
 
-// console.log(window.screen.avalHeight);
-// console.log(window.screen.avalWidth);
+console.log(window.screen.availHeight);
+// console.log(window.screen.availWidth);
 
 
-console.log(window.location);    //~http://127.0.0.1:5500/WEB_LIFE/JS__life/Windows/window.html
-console.log(window.location.href);
+// console.log(window.location);    //~http://127.0.0.1:5500/WEB_LIFE/JS__life/Windows/window.html
+// console.log(window.location.href);
 
-
-
-// ~DOM=>Document object model interacts with html structure .it converts html file into js object(object like structure).DOM is a tree structure. we can access html elements using DOM.
 
 
