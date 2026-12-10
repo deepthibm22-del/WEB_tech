@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container {
+            display: flex;
+            gap: 30px;
+        }
+
+        .left, .right {
+            width: 50%;
+            padding: 20px;
+            border: 1px solid black;
+        }
+
+        input {
+            display: block;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+
+
+</head>
+<body>
+    <div class="container">
+
+    <!-- LEFT SIDE: Employee Form -->
+    <div class="left">
+        <h2>Employee Details</h2>
+
+        <form id="Details">
+            <input type="url" id="image" placeholder="Image URL">
+            <input type="text" id="name" placeholder="Employee Name">
+            <input type="text" id="qualification" placeholder="Qualification">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="designation" placeholder="Designation">
+            <input type="text" id="phone" placeholder="Phone Number">
+            <input type="text" id="address" placeholder="Address">
+            
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE: Employee Profile -->
+    <div class="right">
+        <h2>Employee Profile</h2>
+        <div id="profile"></div>
+    </div>
+
+</div>
+<script src="profile.js"></script>
+</body>
+</html>
