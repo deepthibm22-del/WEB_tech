@@ -1,86 +1,100 @@
+
 // ~handling from
-let profileDetails=document.getElementById("image")
-profileDetails.addEventListener('change',handlingInput)
 
-let inputValue=''
+// let profileDetails = document.getElementById("image")
+// profileDetails.addEventListener('change', handlingInput)
 
-function handlingInput(e){
-    inputValue=e.target.value
-}
+// let inputValue = ''
+
+// function handlingInput(e) {
+//     inputValue = e.target.value
+// }
 
 let btn = document.getElementById("Details")
 btn.addEventListener('submit', handlingClick)
 
-function handlingClick(e){
+function handlingClick(e) {
     e.preventDefault()
-    
 
     // !create new div element
-    let div=document.createElement("div")
-    // div.setAttribute('id','profileDetails')
-    
+
+    let div = document.createElement("div")
+
     // !create new image element
-    let img=document.createElement("img")
-    img.setAttribute('src',inputValue)
-    img.setAttribute('alt',"Profileimage")
+    let inputValue = document.getElementById("image").value
+    let img = document.createElement("img")
+    img.setAttribute('src', inputValue)
 
 
     // !Styling Img
-    img.style.width="100px"
-    img.style.height="100px"
-    img.style.borderRadius='20px'
+
+    img.style.width = "120px"
+    img.style.height = "120px"
+    img.style.borderRadius = '50%'
+    img.style.backgroundSize = "cover"
+    img.style.display = "block"
+    img.style.margin = "auto"
+    img.style.marginBottom = "18px"
 
     // !styling profile
-    div.style.width="300px"
-    div.style.padding="20px"
-    div.style.border="1px solid black"
-    div.style.borderRadius="20px"
-    
+
+    div.style.width = "300px"
+    div.style.padding = "20px"
+    div.style.border = "1px solid black"
+    div.style.borderRadius = "20px"
+
     // !create employee name
-    let name=document.getElementsByTagName('input')[0].value
+
+    let name = document.getElementById("name").value
 
     // !create employee qualification
-    let qualification=document.getElementById("qualification").value
 
+    let qualification = document.getElementById("qualification").value
 
     // !create employee designation
-    let designation=document.getElementById("designation").value
+
+    let designation = document.getElementById("designation").value
 
     // !create employee phone
-    let phone=document.getElementById("phone").value
-    
+
+    let phone = document.getElementById("phone").value
+
     // !create employee email
-    let email=document.getElementById("email").value
+
+    let email = document.getElementById("email").value
 
     // !create employee address
-    let address=document.getElementById("address").value
 
-    
+    let address = document.getElementById("address").value
 
     // !append elements
-    let employeeName=document.createElement("h2")
-    employeeName.textContent=name
 
-    let employeeQualification=document.createElement("h3")
-    employeeQualification.textContent=qualification
+    let employeeName = document.createElement("h2")
+    employeeName.textContent = "Name: " + name
 
-    let employeeDesignation=document.createElement("h3")
-    employeeDesignation.textContent=designation
+    let employeeQualification = document.createElement("h3")
+    employeeQualification.textContent = "Qualification: " + qualification
 
-    let employeePhone=document.createElement("h3")
-    employeePhone.textContent=phone
+    let employeeDesignation = document.createElement("h3")
+    employeeDesignation.textContent = "Designation: " + designation
 
-    let employeeEmail=document.createElement("h3")
-    employeeEmail.textContent=email
+    let employeePhone = document.createElement("h3")
+    employeePhone.textContent = "Phone: " + phone
 
-    let employeeAddress=document.createElement("h3")
-    employeeAddress.textContent=address
+    let employeeEmail = document.createElement("h3")
+    employeeEmail.textContent = "Email: " + email
 
-
+    let employeeAddress = document.createElement("h3")
+    employeeAddress.textContent = "Address: " + address
 
     // !append elements to the profile div
-    div.append(employeeName, employeeQualification, employeeDesignation, employeePhone, employeeEmail, employeeAddress, img)
-    document.getElementById("profile").append(div)
-    
-    
+
+    div.append(img, employeeName, employeeQualification, employeeDesignation, employeePhone, employeeEmail, employeeAddress)
+
+    // !display profile
+
+    let profile = document.getElementById("profile")
+    profile.innerHTML = ""
+    profile.append(div)
+
 }
