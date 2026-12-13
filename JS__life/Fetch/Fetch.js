@@ -12,9 +12,9 @@
 // ~fetch-->it fetches the link and gives a promise
 // !.json-->used to fetch data in readable format.it will give o/p as promise pending.
 // let data = fetch('https://api.github.com/users') //api==>go to chrome search "api github username" to get a link
-//     // console.log(data);//Promise { <pending> }
+    // console.log(data);//Promise { <pending> }
 //     .then((result) => {
-//         // console.log(result);
+        // console.log(result);
         
 //         return result.json()//it converts data into json format
         
