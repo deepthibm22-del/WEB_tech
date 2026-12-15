@@ -93,13 +93,13 @@
 //     age:100,
 //     flag:true
 // }
-// // ~appending the data to existing object
+// ~appending the data to existing object
 // userData.luckyNo='4'
 // console.log(userData);
 // userData.phnNo= 67837374378
 // console.log(userData);//{ name: 'somu', age: 100, flag: true, luckyNo: '4' }
 
-// // ~updating the existing data
+// ~updating the existing data
 // userData.age=24
 // console.log(userData);
 // // ~deleting data
